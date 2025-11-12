@@ -25,9 +25,9 @@ The **Simple Omelette Recipe Page** is a beginner-friendly project that focuses 
     -   Step-by-Step Instructions
     -   Nutrition Table
 
-## 🚀Demo
+## 🚀Live Demo
 
--
+-   [Let's Go](https://baselelsrogy.github.io/simple-omelette-recipe-page/)
 
 ## 🧑‍💻 Author
 
