@@ -1,0 +1,188 @@
+@font-face {
+    font-family: 'font-outfit';
+    src: url('./assets/fonts/outfit/Outfit-VariableFont_wght.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'font-young';
+    src: url('./assets/fonts/young-serif/YoungSerif-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: hsl(30, 54%, 90%);
+}
+
+.container {
+    width: 900px;
+    margin: 40px auto;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 10px;
+}
+
+.content {
+    padding: 30px;
+    width: 840px;
+}
+
+.head-content {
+    margin: 20px 0 30px;
+}
+
+.poster-content {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.main-head {
+    font-size: 50px;
+    margin: 20px 0;
+    font-family: 'font-young';
+    font-weight: 400;
+}
+
+.description {
+    font-family: 'font-outfit';
+    font-size: 16px;
+    line-height: 1.4;
+    color: hsl(30, 10%, 34%);
+}
+
+.preparation {
+    font-family: 'font-outfit';
+    background-color: hsl(330, 100%, 98%);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.head-pre {
+    font-size: 18px;
+    color: hsl(332, 51%, 32%);
+    margin-bottom: 10px;
+}
+
+.list-pre {
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+.des-pre {
+    color: hsl(30, 10%, 34%);
+    padding-left: 15px;
+    margin-bottom: 8px;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.des-pre::marker {
+    color: hsl(332, 51%, 32%);
+    font-size: 13px;
+}
+
+.ingredients,
+.instructions,
+.nutritional {
+    font-family: 'font-outfit';
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #69666668;
+}
+
+.head-ingre,
+.head-inst,
+.head-nutr {
+    font-size: 25px;
+    font-family: 'font-young';
+    font-weight: 400;
+    color: hsl(14, 45%, 36%);
+    margin-bottom: 10px;
+}
+
+.list-ingre,
+.list-inst {
+    font-size: 20px;
+    list-style: square;
+    color: hsl(30, 10%, 34%);
+    margin-left: 22px;
+}
+
+.des-ingre,
+.des-inst {
+    font-size: 18px;
+    margin-bottom: 15px;
+    padding-left: 10px;
+}
+
+.des-ingre::marker,
+.des-inst::marker {
+    font-size: 13px;
+    color: hsl(14, 45%, 36%);
+}
+
+.des-inst {
+    line-height: 1.3;
+}
+
+.nutritional {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.des-nutr {
+    font-size: 16px;
+    color: hsl(30, 10%, 34%);
+    margin-bottom: 5px;
+    margin-top: 20px;
+}
+
+.table-nutr {
+    margin-top: 20px;
+    padding: 10px 20px;
+}
+
+.tb-left {
+    padding: 0 260px 30px 20px;
+    color: hsl(30, 10%, 34%);
+}
+
+.tb-right {
+    position: relative;
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+    padding-bottom: 20px;
+    padding-left: 20px;
+}
+
+.tb-right::after {
+    content: '';
+    position: absolute;
+    bottom: 10px;
+    left: -360px;
+    width: 840px;
+    height: 0.5px;
+    background-color: #69666668;
+}
+
+.attribution {
+    font-size: 15px;
+    color: hsl(14, 45%, 36%);
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.attribution a:link {
+    font-size: 18px;
+    text-decoration: none;
+    color: hsl(332, 51%, 32%);
+}
